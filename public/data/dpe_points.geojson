@@ -1,0 +1,1872 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.363825947937033,
+          48.82458102161721
+        ]
+      },
+      "properties": {
+        "adresse": "50 Rue du Disque 75013 Paris",
+        "surface": 32,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1948,
+        "conso": 8248.7,
+        "emission": 1157
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.142095069599721,
+          48.542561039861354
+        ]
+      },
+      "properties": {
+        "adresse": "12 Rue de la Rouotte 54160 Pulligny",
+        "surface": 74.2,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1947,
+        "conso": 22949.4,
+        "emission": 748.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.318554043655058,
+          48.84762702994544
+        ]
+      },
+      "properties": {
+        "adresse": "74 Rue de Sèvres 75007 Paris",
+        "surface": 38.6,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1948,
+        "conso": 8350.1,
+        "emission": 1761.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4294339847987738,
+          47.44197201939978
+        ]
+      },
+      "properties": {
+        "adresse": "28 Rue du Calvaire 44390 Les Touches",
+        "surface": 57.2,
+        "dpe": "D",
+        "ges": "B",
+        "conso": 13645.4,
+        "emission": 434.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.567392985729962,
+          48.90032396404854
+        ]
+      },
+      "properties": {
+        "adresse": "41 Rue Henri Barbusse 93370 Montfermeil",
+        "surface": 32.2,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1947,
+        "conso": 8371.7,
+        "emission": 264.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5989960026510905,
+          43.64785200616111
+        ]
+      },
+      "properties": {
+        "adresse": "21ter Avenue Sambre et Meuse 32000 Auch",
+        "surface": 37.8,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2006,
+        "conso": 6818.9,
+        "emission": 209.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.271705006166855,
+          46.60422397559692
+        ]
+      },
+      "properties": {
+        "adresse": "Route de Valteuse 71420 Ciry-le-Noble",
+        "surface": 120,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1947,
+        "conso": 18489.1,
+        "emission": 5338.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5738760098704088,
+          47.79950396505427
+        ]
+      },
+      "properties": {
+        "adresse": "9 Rue de la Marine 89000 Auxerre",
+        "surface": 33,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1947,
+        "conso": 10764.9,
+        "emission": 347
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8406709610961347,
+          47.89177098718844
+        ]
+      },
+      "properties": {
+        "adresse": "Rue Claude Debussy 45380 La Chapelle-Saint-Mesmin",
+        "surface": 64,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1977,
+        "conso": 14684,
+        "emission": 470
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.474923048080399,
+          47.479564970553405
+        ]
+      },
+      "properties": {
+        "adresse": "Boulevard de l'Océan 56760 Pénestin",
+        "surface": 115,
+        "dpe": "E",
+        "ges": "E",
+        "annee": 1975,
+        "conso": 34139,
+        "emission": 6364.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.234704359032687,
+          47.963173257450535
+        ]
+      },
+      "properties": {
+        "adresse": "Chemin Haulweg 68570 Soultzmatt",
+        "surface": 77,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1995,
+        "conso": 21915.6,
+        "emission": 708.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9113209531387965,
+          46.480643969857184
+        ]
+      },
+      "properties": {
+        "adresse": "263 Rue du Chat Ferre 85570 Petosse",
+        "surface": 144.4,
+        "dpe": "C",
+        "ges": "A",
+        "conso": 23570.5,
+        "emission": 789.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.216304977595832,
+          45.38199597429035
+        ]
+      },
+      "properties": {
+        "adresse": "Route de Nurlet 43110 Aurec-sur-Loire",
+        "surface": 90.1,
+        "dpe": "F",
+        "ges": "C",
+        "annee": 1974,
+        "conso": 32339.2,
+        "emission": 1076.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.388522018853051,
+          49.04955803845059
+        ]
+      },
+      "properties": {
+        "adresse": "Avenue Otmus 02400 Château-Thierry",
+        "surface": 64.6,
+        "dpe": "E",
+        "ges": "C",
+        "annee": 1973,
+        "conso": 17057.6,
+        "emission": 801
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.781102033920986,
+          48.249120035404125
+        ]
+      },
+      "properties": {
+        "adresse": "2 Rue de lâ€ Ille 35630 Vignoc",
+        "surface": 50.7,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1989,
+        "conso": 11178.4,
+        "emission": 353.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0409810363317782,
+          48.936060031707484
+        ]
+      },
+      "properties": {
+        "adresse": "Lotissement Bellevue 50420 Tessy-Bocage",
+        "surface": 66.2,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1989,
+        "conso": 19798.1,
+        "emission": 648.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.32291901616247,
+          46.93575397733401
+        ]
+      },
+      "properties": {
+        "adresse": "Rue du Stade 25300 Vuillecin",
+        "surface": 42,
+        "dpe": "E",
+        "ges": "C",
+        "annee": 2006,
+        "conso": 15801.3,
+        "emission": 512.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.3758150427875719,
+          42.97310398228671
+        ]
+      },
+      "properties": {
+        "adresse": "16 Rue du 19 Mars 1962 65410 Sarrancolin",
+        "surface": 148,
+        "dpe": "D",
+        "ges": "A",
+        "annee": 2001,
+        "conso": 29111.6,
+        "emission": 874.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.664173034970049,
+          48.92996101663855
+        ]
+      },
+      "properties": {
+        "adresse": "6 Rue des Remparts 67110 Reichshoffen",
+        "surface": 136.1,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1947,
+        "conso": 31416.8,
+        "emission": 1035.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2419560295615577,
+          48.818892007421084
+        ]
+      },
+      "properties": {
+        "adresse": "7 Route des Gardes 92190 Meudon",
+        "surface": 48.2,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1978,
+        "conso": 11408.6,
+        "emission": 7.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.636073036793115,
+          45.86682601501999
+        ]
+      },
+      "properties": {
+        "adresse": "209 Route des Chozeaux 74120 Demi-Quartier",
+        "surface": 144.4,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 2010,
+        "conso": 28919.2,
+        "emission": 922.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5144620294881445,
+          49.17470197227495
+        ]
+      },
+      "properties": {
+        "adresse": "3 Impasse de la Maisonnette 14740 Thue et Mue",
+        "surface": 128,
+        "dpe": "D",
+        "ges": "D",
+        "conso": 26601.6,
+        "emission": 6343.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.453914049145412,
+          48.707915970020984
+        ]
+      },
+      "properties": {
+        "adresse": "33b Avenue de la République 91230 Montgeron",
+        "surface": 70.8,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 1989,
+        "conso": 11924.5,
+        "emission": 376.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4028629811755384,
+          48.92431300264602
+        ]
+      },
+      "properties": {
+        "adresse": "43 Avenue Jean Jaurès 93120 La Courneuve",
+        "surface": 34.6,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1994,
+        "conso": 9831.6,
+        "emission": 310.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.358909950335595,
+          43.347984040821125
+        ]
+      },
+      "properties": {
+        "adresse": "Avenue de Saint Louis 13015 Marseille",
+        "surface": 57.5,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1958,
+        "conso": 12917.7,
+        "emission": 2814.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.631193983789823,
+          45.69514304206261
+        ]
+      },
+      "properties": {
+        "adresse": "Lieu Dit la Goutte 63880 Olliergues",
+        "surface": 63,
+        "dpe": "G",
+        "ges": "C",
+        "annee": 1948,
+        "conso": 54174.6,
+        "emission": 1617.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.068019010192413,
+          48.283308965593754
+        ]
+      },
+      "properties": {
+        "adresse": "31 Rue Victor Hugo 10120 Saint-André-les-Vergers",
+        "surface": 64.2,
+        "dpe": "E",
+        "ges": "E",
+        "annee": 1969,
+        "conso": 20004.7,
+        "emission": 4431.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1526370190932056,
+          48.814117972621446
+        ]
+      },
+      "properties": {
+        "adresse": "59 Avenue des Etats Unis 78000 Versailles",
+        "surface": 58.2,
+        "dpe": "E",
+        "ges": "E",
+        "annee": 1965,
+        "conso": 16160,
+        "emission": 3527.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6117590322367015,
+          48.787418025434775
+        ]
+      },
+      "properties": {
+        "adresse": "74 Rue des Berchères 77340 Pontault-Combault",
+        "surface": 66.2,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2007,
+        "conso": 10615,
+        "emission": 328.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.584168951582194,
+          50.47572895910641
+        ]
+      },
+      "properties": {
+        "adresse": "13 Rue du 1er Mai 62940 Haillicourt",
+        "surface": 125,
+        "dpe": "E",
+        "ges": "B",
+        "conso": 38863.8,
+        "emission": 1292.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.86306094657111,
+          48.70836100478103
+        ]
+      },
+      "properties": {
+        "adresse": "Boulevard Etienne Hardy 77610 Fontenay-Trésigny",
+        "surface": 49.8,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1947,
+        "conso": 14013.9,
+        "emission": 452.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2586509339006806,
+          48.902431032591615
+        ]
+      },
+      "properties": {
+        "adresse": "101 Boulevard de Verdun 92400 Courbevoie",
+        "surface": 49,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1985,
+        "conso": 10975.1,
+        "emission": 343
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.209301045853218,
+          46.1603009957188
+        ]
+      },
+      "properties": {
+        "adresse": "22 Chemin du vieux mûrier 74560 Monnetier-Mornex",
+        "surface": 164.7,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1949,
+        "conso": 40060,
+        "emission": 6571.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.474652055442251,
+          43.324223006201365
+        ]
+      },
+      "properties": {
+        "adresse": "1217 Route du Luc 83680 La Garde-Freinet",
+        "surface": 162.5,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1978,
+        "conso": 44152,
+        "emission": 1440.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.766065023260122,
+          48.57720701043653
+        ]
+      },
+      "properties": {
+        "adresse": "6 Rue de Rome 67000 Strasbourg",
+        "surface": 67,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1970,
+        "conso": 11420.1,
+        "emission": 748.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4508409590747777,
+          48.873332021002156
+        ]
+      },
+      "properties": {
+        "adresse": "58 Rue des Ramenas 93100 Montreuil",
+        "surface": 30.2,
+        "dpe": "D",
+        "ges": "A",
+        "annee": 2012,
+        "conso": 6860.7,
+        "emission": 210.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.17014206923331865,
+          49.551009967133204
+        ]
+      },
+      "properties": {
+        "adresse": "Rue Pablo Picasso 76290 Montivilliers",
+        "surface": 91.6,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1981,
+        "conso": 10889.3,
+        "emission": 2173.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.399091053255206,
+          48.54581898427555
+        ]
+      },
+      "properties": {
+        "adresse": "12 Le Bas de la Cote 22810 Plounévez-Moëdec",
+        "surface": 20.2,
+        "dpe": "F",
+        "ges": "F",
+        "annee": 1947,
+        "conso": 7744.8,
+        "emission": 1903.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6555300355847036,
+          44.788288971811056
+        ]
+      },
+      "properties": {
+        "adresse": "130 Avenue du Haut Lévèque 33600 Pessac",
+        "surface": 68.9,
+        "dpe": "C",
+        "ges": "C",
+        "conso": 4605.4,
+        "emission": 836.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.044973008782966,
+          49.48281801384688
+        ]
+      },
+      "properties": {
+        "adresse": "14 Rue Meret 60112 Troissereux",
+        "surface": 71.8,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1976,
+        "conso": 14214.4,
+        "emission": 452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4025239917057775,
+          43.2863980448829
+        ]
+      },
+      "properties": {
+        "adresse": "7 Impasse Masserini 13010 Marseille",
+        "surface": 87.7,
+        "dpe": "F",
+        "ges": "E",
+        "annee": 1920,
+        "conso": 29560.4,
+        "emission": 5625.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.420092046575984,
+          45.20423495774803
+        ]
+      },
+      "properties": {
+        "adresse": "Chemin du Lot de la Plaine 38470 Vinay",
+        "surface": 83,
+        "dpe": "B",
+        "ges": "B",
+        "annee": 1976,
+        "conso": 7454.5,
+        "emission": 505.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1383980140325978,
+          48.86459304164451
+        ]
+      },
+      "properties": {
+        "adresse": "Bougival",
+        "surface": 77,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1961,
+        "conso": 9282.1,
+        "emission": 1959.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6301979625887043,
+          44.93670897565993
+        ]
+      },
+      "properties": {
+        "adresse": "30 Rue Charles Lindbergh 33290 Blanquefort",
+        "surface": 85.3,
+        "dpe": "B",
+        "ges": "A",
+        "annee": 2019,
+        "conso": 6184.1,
+        "emission": 2.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.29575301251223046,
+          44.82635802837553
+        ]
+      },
+      "properties": {
+        "adresse": "18 Domaine de Bacchus 33750 Saint-Quentin-de-Baron",
+        "surface": 95,
+        "dpe": "B",
+        "ges": "A",
+        "annee": 2013,
+        "conso": 7909.7,
+        "emission": 245.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.802547951299247,
+          43.92554598153866
+        ]
+      },
+      "properties": {
+        "adresse": "100 Rue Corelli 84000 Avignon",
+        "surface": 66,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2004,
+        "conso": 10407.2,
+        "emission": 324
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8173960425032005,
+          43.09245497736978
+        ]
+      },
+      "properties": {
+        "adresse": "Chemin de Repentance 83140 Six-Fours-les-Plages",
+        "surface": 43.4,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1989,
+        "conso": 8372.8,
+        "emission": 261.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.877900992872814,
+          43.60887201426455
+        ]
+      },
+      "properties": {
+        "adresse": "15 Rue de la Croix d'Or 34000 Montpellier",
+        "surface": 91.6,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1948,
+        "conso": 18818.6,
+        "emission": 4215.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2566069495343597,
+          45.96905797334005
+        ]
+      },
+      "properties": {
+        "adresse": "2 Rue des Roules 63260 Thuret",
+        "surface": 250,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1947,
+        "conso": 34126.7,
+        "emission": 7605.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4737640514362131,
+          43.56442102563325
+        ]
+      },
+      "properties": {
+        "adresse": "17 Avenue du Colonel Roche 31400 Toulouse",
+        "surface": 19.9,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2008,
+        "conso": 4243.1,
+        "emission": 127
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.162738993221898,
+          43.65919702084713
+        ]
+      },
+      "properties": {
+        "adresse": "105 Avenue Cyrille Besset 06800 Cagnes-sur-Mer",
+        "surface": 36.6,
+        "dpe": "E",
+        "ges": "E",
+        "conso": 9950.8,
+        "emission": 2112.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.866796992456118,
+          45.75680202630939
+        ]
+      },
+      "properties": {
+        "adresse": "249 Rue Paul Bert 69003 Lyon",
+        "surface": 19.2,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 1900,
+        "conso": 4267.9,
+        "emission": 126.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.341254015671294,
+          48.776228992239275
+        ]
+      },
+      "properties": {
+        "adresse": "L'Haÿ-les-Roses",
+        "surface": 71,
+        "dpe": "C",
+        "ges": "B",
+        "annee": 1969,
+        "conso": 8367.6,
+        "emission": 715.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5568840605972125,
+          44.81315301643889
+        ]
+      },
+      "properties": {
+        "adresse": "Rue Brulatour 33800 Bordeaux",
+        "surface": 52,
+        "dpe": "D",
+        "ges": "B",
+        "conso": 10968,
+        "emission": 353.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2789710075189555,
+          47.044745992608824
+        ]
+      },
+      "properties": {
+        "adresse": "Reclesne",
+        "surface": 145,
+        "dpe": "E",
+        "ges": "D",
+        "annee": 1948,
+        "conso": 34273,
+        "emission": 7105
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1526499533078454,
+          48.768910006979326
+        ]
+      },
+      "properties": {
+        "adresse": "67 Rue Charles de Gaulle 78350 Jouy-en-Josas",
+        "surface": 15.3,
+        "dpe": "B",
+        "ges": "A",
+        "annee": 1989,
+        "conso": 1896.3,
+        "emission": 61.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4890899387775316,
+          48.7733979574083
+        ]
+      },
+      "properties": {
+        "adresse": "Bonneuil-sur-Marne",
+        "surface": 74,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 1961,
+        "conso": 10002.2,
+        "emission": 177.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.660893941887236,
+          48.090213029423545
+        ]
+      },
+      "properties": {
+        "adresse": "23 Boulevard Pierre le Moine 35000 Rennes",
+        "surface": 58,
+        "dpe": "F",
+        "ges": "F",
+        "annee": 1948,
+        "conso": 23869.4,
+        "emission": 5267.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.062184050360777,
+          48.86604898928975
+        ]
+      },
+      "properties": {
+        "adresse": "35bis Chemin de la Côte du Moulin 78620 L'Étang-la-Ville",
+        "surface": 177,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1982,
+        "conso": 26722.2,
+        "emission": 4233.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.177309044147278,
+          43.66058001778069
+        ]
+      },
+      "properties": {
+        "adresse": "110 Avenue de Nice 06800 Cagnes-sur-Mer",
+        "surface": 122.1,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1973,
+        "conso": 20869.2,
+        "emission": 4129.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2647200220667856,
+          45.8306380096448
+        ]
+      },
+      "properties": {
+        "adresse": "6 Rue du 71 Ème Mobiles 87000 Limoges",
+        "surface": 44.6,
+        "dpe": "F",
+        "ges": "C",
+        "conso": 17966.4,
+        "emission": 584.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2711070002445117,
+          43.2364890141085
+        ]
+      },
+      "properties": {
+        "adresse": "Rue des Hesperides 34350 Valras-Plage",
+        "surface": 29.3,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1985,
+        "conso": 2569.4,
+        "emission": 175.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.457342947587346,
+          46.329609009195266
+        ]
+      },
+      "properties": {
+        "adresse": "10 Rue de la Burgonce 79000 Niort",
+        "surface": 90.4,
+        "dpe": "D",
+        "ges": "A",
+        "annee": 1949,
+        "conso": 16524.9,
+        "emission": 522.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6721330558468883,
+          46.54556902719279
+        ]
+      },
+      "properties": {
+        "adresse": "1 Allée de la Mairie 85150 Sainte-Foy",
+        "surface": 93.8,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2022,
+        "conso": 12079.9,
+        "emission": 366.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0376169334815577,
+          50.383669977574286
+        ]
+      },
+      "properties": {
+        "adresse": "Avenue Jean Moulin 62140 Huby-Saint-Leu",
+        "surface": 33,
+        "dpe": "E",
+        "ges": "E",
+        "conso": 9745.7,
+        "emission": 2020.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2181510656640326,
+          48.700396967909136
+        ]
+      },
+      "properties": {
+        "adresse": "13 Avenue du Général de Gaulle 91140 Villebon-sur-Yvette",
+        "surface": 60.6,
+        "dpe": "F",
+        "ges": "F",
+        "annee": 1969,
+        "conso": 20678,
+        "emission": 4554.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.467274979657493,
+          43.537624041052425
+        ]
+      },
+      "properties": {
+        "adresse": "5 Rue des Jardins 83300 Draguignan",
+        "surface": 18.3,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1949,
+        "conso": 5351.8,
+        "emission": 166.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.142006006452122,
+          43.51705596831944
+        ]
+      },
+      "properties": {
+        "adresse": "380 Avenue de la Laune 30240 Le Grau-du-Roi",
+        "surface": 40.8,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1990,
+        "conso": 4793.6,
+        "emission": 326.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.791383975774589,
+          45.76589795821982
+        ]
+      },
+      "properties": {
+        "adresse": "29 Rue Professeur Patel 69009 Lyon",
+        "surface": 111.6,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1948,
+        "conso": 22381.9,
+        "emission": 4475.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.307180967430216,
+          48.8551579728205
+        ]
+      },
+      "properties": {
+        "adresse": "29 Avenue de la Motte-Picquet 75007 Paris",
+        "surface": 131,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1947,
+        "conso": 22559.5,
+        "emission": 4916.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1304250335876658,
+          48.82985795729007
+        ]
+      },
+      "properties": {
+        "adresse": "2 Rue des Avenelles 77169 Boissy-le-Châtel",
+        "surface": 225,
+        "dpe": "E",
+        "ges": "E",
+        "annee": 1945,
+        "conso": 54433.1,
+        "emission": 11700
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.153305025067722,
+          49.154066999439756
+        ]
+      },
+      "properties": {
+        "adresse": "3 Avenue Jean Jaurès 57140 Woippy",
+        "surface": 83,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1992,
+        "conso": 10550.2,
+        "emission": 1974.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.533175021883341,
+          48.3524450331274
+        ]
+      },
+      "properties": {
+        "adresse": "8 La Ville Ain 22510 Trébry",
+        "surface": 56.3,
+        "dpe": "G",
+        "ges": "C",
+        "annee": 1949,
+        "conso": 35260.4,
+        "emission": 1192.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.039129861614553,
+          43.649698670366426
+        ]
+      },
+      "properties": {
+        "adresse": "8 Avenue de la Gare 34130 Mudaison",
+        "surface": 63.4,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2002,
+        "conso": 9415.7,
+        "emission": 291.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.599379960025347,
+          43.3267950145373
+        ]
+      },
+      "properties": {
+        "adresse": "Quartier Riou 13360 Roquevaire",
+        "surface": 88.4,
+        "dpe": "C",
+        "ges": "A",
+        "annee": 2002,
+        "conso": 15383.1,
+        "emission": 500.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.995603027072035,
+          43.1863530185265
+        ]
+      },
+      "properties": {
+        "adresse": "5 Rue Simon Castan 11100 Narbonne",
+        "surface": 50.2,
+        "dpe": "B",
+        "ges": "A",
+        "annee": 2016,
+        "conso": 4177.7,
+        "emission": 135.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.936827035371883,
+          43.48562300495807
+        ]
+      },
+      "properties": {
+        "adresse": "6 Avenue du Trayas 06590 Théoule-sur-Mer",
+        "surface": 25.7,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1978,
+        "conso": 9218.3,
+        "emission": 297.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.242850044870032,
+          45.51503098617081
+        ]
+      },
+      "properties": {
+        "adresse": "Chemin de Murisay 38300 Culin",
+        "surface": 107.8,
+        "dpe": "A",
+        "ges": "A",
+        "conso": 6052.9,
+        "emission": 194.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4166319760547927,
+          43.594276968286835
+        ]
+      },
+      "properties": {
+        "adresse": "2b Avenue Rémy Sans 31300 Toulouse",
+        "surface": 73,
+        "dpe": "D",
+        "ges": "D",
+        "conso": 16560.8,
+        "emission": 3337.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9732919926405526,
+          50.6492070172761
+        ]
+      },
+      "properties": {
+        "adresse": "Rue du Molinel (Lomme) 59000 Lille",
+        "surface": 75,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1992,
+        "conso": 19551.5,
+        "emission": 582.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0820130370585943,
+          50.37231698665756
+        ]
+      },
+      "properties": {
+        "adresse": "193 Rue Saint Thomas 59500 Douai",
+        "surface": 67,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1880,
+        "conso": 9677.9,
+        "emission": 1867.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.360995048372214,
+          48.793468039846225
+        ]
+      },
+      "properties": {
+        "adresse": "Villejuif",
+        "surface": 36,
+        "dpe": "E",
+        "ges": "E",
+        "annee": 1961,
+        "conso": 9154.8,
+        "emission": 1960.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.203489957917107,
+          49.07699102298872
+        ]
+      },
+      "properties": {
+        "adresse": "106 Grande Rue 95630 Mériel",
+        "surface": 75,
+        "dpe": "D",
+        "ges": "B",
+        "annee": 1981,
+        "conso": 18614.9,
+        "emission": 606
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4539769743178164,
+          47.59091996628482
+        ]
+      },
+      "properties": {
+        "adresse": "17 Rue du Docteur Audy 41350 Huisseau-sur-Cosson",
+        "surface": 71,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1900,
+        "conso": 11778.4,
+        "emission": 2330.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6132450104979708,
+          44.84800804268079
+        ]
+      },
+      "properties": {
+        "adresse": "44 Rue Charles Chaumet 33000 Bordeaux",
+        "surface": 21,
+        "dpe": "E",
+        "ges": "B",
+        "conso": 6642.2,
+        "emission": 207.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.070711040870563,
+          48.286042040920705
+        ]
+      },
+      "properties": {
+        "adresse": "7 Rue Maurice Ravel 10120 Saint-André-les-Vergers",
+        "surface": 77.4,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1981,
+        "conso": 11291.8,
+        "emission": 2139.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.975997009462909,
+          45.501179981959055
+        ]
+      },
+      "properties": {
+        "adresse": "Chemin des fontanettes 73800 Porte-de-Savoie",
+        "surface": 68,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 2007,
+        "conso": 7674.2,
+        "emission": 20.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.392714980325859,
+          43.26888100821402
+        ]
+      },
+      "properties": {
+        "adresse": "58 Boulevard Michelet 13008 Marseille",
+        "surface": 74,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1965,
+        "conso": 10311,
+        "emission": 2020.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.579283983369775,
+          44.27367000166927
+        ]
+      },
+      "properties": {
+        "adresse": "Route de la Foux 04260 Allos",
+        "surface": 14.2,
+        "dpe": "E",
+        "ges": "B",
+        "conso": 5414.9,
+        "emission": 166.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.556636989759469,
+          45.659204032194545
+        ]
+      },
+      "properties": {
+        "adresse": "Rue de la Croix Bertrand 69850 Saint-Martin-en-Haut",
+        "surface": 64,
+        "dpe": "D",
+        "ges": "C",
+        "annee": 1948,
+        "conso": 11788.1,
+        "emission": 1470.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8553800593586587,
+          43.962975969024576
+        ]
+      },
+      "properties": {
+        "adresse": "Boulevard des Remparts 30170 Saint-Hippolyte-du-Fort",
+        "surface": 68,
+        "dpe": "C",
+        "ges": "C",
+        "annee": 1961,
+        "conso": 8541.7,
+        "emission": 1652.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4906299985747666,
+          47.096907032053664
+        ]
+      },
+      "properties": {
+        "adresse": "5 Allée Anatole France 18390 Saint-Germain-du-Puy",
+        "surface": 88,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1981,
+        "conso": 16133.7,
+        "emission": 3225.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3409810483800597,
+          48.85554999608954
+        ]
+      },
+      "properties": {
+        "adresse": "53t Quai des Grands Augustins 75006 Paris",
+        "surface": 44,
+        "dpe": "C",
+        "ges": "C",
+        "conso": 6921.2,
+        "emission": 1274
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7206520361642905,
+          49.141222982822754
+        ]
+      },
+      "properties": {
+        "adresse": "Saint Avold Nord 57500 Saint-Avold",
+        "surface": 91,
+        "dpe": "D",
+        "ges": "D",
+        "annee": 1948,
+        "conso": 18877.5,
+        "emission": 3831.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.102312027441414,
+          47.880194991754834
+        ]
+      },
+      "properties": {
+        "adresse": "Rue de Sanzor 72430 Noyen-sur-Sarthe",
+        "surface": 75,
+        "dpe": "G",
+        "ges": "C",
+        "annee": 1947,
+        "conso": 40969.9,
+        "emission": 1371.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.2657630491301911,
+          48.539508971391484
+        ]
+      },
+      "properties": {
+        "adresse": "Lieu Dit Montperroux 61500 Essay",
+        "surface": 67.6,
+        "dpe": "G",
+        "ges": "F",
+        "annee": 1947,
+        "conso": 32223,
+        "emission": 6308.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.499266023737096,
+          48.5381699732844
+        ]
+      },
+      "properties": {
+        "adresse": "5 Route de Dachstein 67120 Molsheim",
+        "surface": 53.1,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1987,
+        "conso": 15556.5,
+        "emission": 502.3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4286909426558592,
+          43.63646497292279
+        ]
+      },
+      "properties": {
+        "adresse": "28 Avenue Jean Lartigau 40130 Capbreton",
+        "surface": 212,
+        "dpe": "E",
+        "ges": "B",
+        "annee": 1948,
+        "conso": 57352.7,
+        "emission": 1878.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.83499298019475,
+          45.73651301865756
+        ]
+      },
+      "properties": {
+        "adresse": "34 Rue Clément Marot 69007 Lyon",
+        "surface": 17.4,
+        "dpe": "C",
+        "ges": "B",
+        "annee": 2006,
+        "conso": 3087.6,
+        "emission": 219.1
+      }
+    }
+  ]
+}

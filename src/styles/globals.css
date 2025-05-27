@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 255, 255, 255;
+}
+
+html,
+body,
+#__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+
+.cesium-viewer-toolbar {
+  left: 32px !important;
+  top: 32px !important;
+  z-index: 30;
+}
+
+.cesium-viewer-geocoderContainer {
+  left: 32px !important;
+  top: 80px !important;
+  z-index: 30;
+}
+
+.cesium-widget-credits {
+  display: none !important; /* Pour masquer les crédits si besoin */
+}
+
+.cesium-button {
+  border-radius: 8px !important;
+  background: #000305 !important;
+  border: 1px solid #00040a !important;
+  color: #111827 !important;
+}
