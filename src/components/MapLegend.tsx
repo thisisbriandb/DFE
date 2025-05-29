@@ -1,5 +1,4 @@
 import React from 'react';
-import * as Cesium from 'cesium';
 
 interface MapLegendProps {
   onFilterChange: (selectedDPE: string[]) => void;
@@ -27,21 +26,43 @@ export const MapLegend: React.FC<MapLegendProps> = ({ onFilterChange }) => {
   };
 
   return (
-    <div className="absolute bottom-8 left-8 bg-white p-4 rounded-lg shadow-lg z-10">
-      <h3 className="text-lg font-bold mb-2">Légende DPE</h3>
-      <div className="flex space-x-4">
+    <div className="p-6 space-y-6">
+      {/* Description */}
+      <div>
+        <h3 className="text-lg font-bold mb-2">Filtres DPE</h3>
+        <p className="text-sm text-gray-600">
+          Sélectionnez les classes DPE à afficher sur la carte
+        </p>
+      </div>
+
+      {/* Filtres DPE */}
+      <div className="space-y-2">
         {Object.entries(DPE_COLORS).map(([dpe, colorClass]) => (
-          <label key={dpe} className="flex items-center space-x-2 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={selectedDPE.includes(dpe)}
-              onChange={() => handleToggleDPE(dpe)}
-              className="rounded"
-            />
-            <span className={`w-6 h-6 ${colorClass} rounded`}></span>
-            <span>DPE {dpe}</span>
-          </label>
+          <button
+            key={dpe}
+            onClick={() => handleToggleDPE(dpe)}
+            className={`
+              w-full flex items-center justify-between p-3 rounded-lg transition-all
+              ${selectedDPE.includes(dpe) 
+                ? `${colorClass} text-white shadow-md` 
+                : 'bg-gray-50 text-gray-700 hover:bg-gray-100'}
+            `}
+          >
+            <span className="text-base font-semibold">Classe {dpe}</span>
+            <span className="text-sm">
+              {selectedDPE.includes(dpe) ? '✓' : ''}
+            </span>
+          </button>
         ))}
+      </div>
+
+      {/* Légende des couleurs */}
+      <div className="pt-4 border-t">
+        <p className="text-sm text-gray-600 mb-2">Performance énergétique</p>
+        <div className="flex items-center justify-between text-xs text-gray-500">
+          <span>Excellente</span>
+          <span>Médiocre</span>
+        </div>
       </div>
     </div>
   );

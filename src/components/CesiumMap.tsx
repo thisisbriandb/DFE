@@ -10,6 +10,7 @@ export const CesiumMap: React.FC = () => {
   const [dataSource, setDataSource] = useState<Cesium.GeoJsonDataSource | null>(null);
   const [viewer, setViewer] = useState<Cesium.Viewer | null>(null);
   const [entities, setEntities] = useState<any[]>([]);
+  const [activeTab, setActiveTab] = useState<'stats' | 'filters'>('stats');
 
   useEffect(() => {
     // Ensure the container is mounted and has dimensions
@@ -201,29 +202,61 @@ export const CesiumMap: React.FC = () => {
 
   return (
     <div className="relative w-full h-screen">
+      {/* Carte Cesium */}
       <div 
         ref={viewerRef} 
         className={`w-full h-full ${styles.viewer}`}
-        style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0 }}
       />
-      <MapLegend onFilterChange={handleFilterChange} />
-      
-      {/* Barre de recherche déplacée */}
-      <div className="absolute left-4 top-20 z-10">
+
+      {/* Panneau latéral droit fixe */}
+      <div className="absolute top-0 right-0 h-full w-96 bg-white shadow-lg flex flex-col">
+        {/* En-tête avec onglets */}
+        <div className="border-b">
+          <div className="flex">
+            <button
+              onClick={() => setActiveTab('stats')}
+              className={`flex-1 py-3 px-4 text-center font-semibold transition-colors
+                ${activeTab === 'stats' 
+                  ? 'bg-blue-50 text-blue-600 border-b-2 border-blue-600' 
+                  : 'text-gray-600 hover:bg-gray-50'}`}
+            >
+              Statistiques
+            </button>
+            <button
+              onClick={() => setActiveTab('filters')}
+              className={`flex-1 py-3 px-4 text-center font-semibold transition-colors
+                ${activeTab === 'filters' 
+                  ? 'bg-blue-50 text-blue-600 border-b-2 border-blue-600' 
+                  : 'text-gray-600 hover:bg-gray-50'}`}
+            >
+              Filtres
+            </button>
+          </div>
+        </div>
+
+        {/* Contenu des onglets */}
+        <div className="flex-1 overflow-y-auto">
+          {activeTab === 'stats' ? (
+            <StatsPanel data={entities} />
+          ) : (
+            <MapLegend onFilterChange={handleFilterChange} />
+          )}
+        </div>
+      </div>
+
+      {/* Barre de recherche */}
+      <div className="absolute left-4 top-4 z-10">
         <input 
           type="text" 
           placeholder="Rechercher une adresse..."
-          className="p-2 rounded border shadow-lg w-64"
+          className="p-2 rounded-lg border shadow-lg w-64 bg-white/90 backdrop-blur-sm"
           onChange={(e) => handleSearch(e.target.value)}
         />
       </div>
 
-      {/* StatsPanel */}
-      <StatsPanel data={entities} />
-      
       {/* Info panel pour l'entité sélectionnée */}
       {selectedEntity && (
-        <div className="absolute top-4 right-72 bg-white p-4 rounded-lg shadow-lg z-10">
+        <div className="absolute top-16 left-4 bg-white/90 backdrop-blur-sm p-4 rounded-lg shadow-lg z-10 max-w-md">
           <h4 className="font-bold">{selectedEntity.properties?.adresse?.getValue()}</h4>
           <p>DPE: {selectedEntity.properties?.dpe?.getValue()}</p>
           <p>GES: {selectedEntity.properties?.ges?.getValue()}</p>
